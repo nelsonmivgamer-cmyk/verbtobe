@@ -1,0 +1,6 @@
+{
+  "name": "Práctica Verbo To Be y Present Continuous",
+  "description": "Aplicación interactiva de inglés nivel A1 para practicar el verbo To Be y el presente continuo con shadowing de voz, análisis de pronunciación y ejercicios de estructura invertida.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
